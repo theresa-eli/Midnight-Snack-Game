@@ -3,8 +3,11 @@
                                          LoFi Chill Pixelart Game
 
         🍜 A cozy late-night Japanese street food stall game built with Python and Pygame 🌃
+        
                                   🛠️Developed in *Ubuntu*WSL*🛠️
+                                  
               Welcome to your late night Japanese street food stall in the rain! 
+              
 Your goal is to welcome night wanderers taking shelter under the eaves and serve them warm food and drinks. 
 
                           How to Download & Play
